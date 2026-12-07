@@ -1,24 +1,33 @@
 {
     "info": {
-        "buildVersion": "2552",
-        "cmdVersion": "2.5.5.2",
+        "buildVersion": "3000",
+        "cmdVersion": "3.0.0.0",
         "securityUpdate": "no"
     },
     "whatsNew": [
-        "Code improvements & fixes.",
-        "Adaugata optiune pentru auto capitalize la mesajele trimise.",
-        "A fost facut un rebranding al modului. Daca aveti mod-ul pe disk-ul C, dupa update intrati in folder-ul principal al jocului -> moonloader si stergeti fisierul LustCMD.luac.",
-        "Imbunatatit testul gun cu jucatorii de level 90+.",
-        "Pentru a nu afecta performanta modului, Lust Chat a fost sters. Acesta va fi descarcat automat ca un mod separat daca l-ati utilizat pana acum.",
-        "Chat ID improvements & design updates.",
-        "Actualizat aspectul pentru modificarea temei din meniu.",
-        "Smartphone-ul acum functioneaza si cu Chat ID activat.",
-        "Adaugat Chat ID.",
-        "Adaugat Command Blocker. Acesta va ofera posibilitatea sa blocati accesul la anumite comenzi pe care le alegeti voi.",
-        "Adaugate logout logs pentru a vedea lista cu toti prietenii care au parasit serverul cat timp erati online.",
-        "Adaugate notificari custom la deconectarea prietenilor de pe server. Se poate reveni si la metoda veche tip chat text."
+        "Adaugata detectare automata cand clientul ajunge la mal la testul boat.",
+        "Rezolvat bug auto login.",
+        "Imbunatatiri generale de performanta pentru toate functionalitatile.",
+        "Chat ID optimizat pentru o performanta sporita.",
+        "Adaugata optiunea de a vedea cand prietenii se logheaza pe server.",
+        "Rezolvate bug-uri la licenta fly automata de pe cladiri si la licentele automate cu lvl 90+.",
+        "Design imbunatatit, fresh, clean, modern."
     ],
     "updateLogsNew": {
+        "v2.5": [
+            "Code improvements & fixes.",
+            "Adaugata optiune pentru auto capitalize la mesajele trimise.",
+            "A fost facut un rebranding al modului. Daca aveti mod-ul pe disk-ul C, dupa update intrati in folder-ul principal al jocului -> moonloader si stergeti fisierul LustCMD.luac.",
+            "Imbunatatit testul gun cu jucatorii de level 90+.",
+            "Pentru a nu afecta performanta modului, Lust Chat a fost sters. Acesta va fi descarcat automat ca un mod separat daca l-ati utilizat pana acum.",
+            "Chat ID improvements & design updates.",
+            "Actualizat aspectul pentru modificarea temei din meniu.",
+            "Smartphone-ul acum functioneaza si cu Chat ID activat.",
+            "Adaugat Chat ID.",
+            "Adaugat Command Blocker. Acesta va ofera posibilitatea sa blocati accesul la anumite comenzi pe care le alegeti voi.",
+            "Adaugate logout logs pentru a vedea lista cu toti prietenii care au parasit serverul cat timp erati online.",
+            "Adaugate notificari custom la deconectarea prietenilor de pe server. Se poate reveni si la metoda veche tip chat text."
+        ],
         "v2.4": [
             "Adaugate push notifications pentru anumite optiuni ale modului.",
             "Modificat aspectul mesajului in Lust Chat.",
