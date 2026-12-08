@@ -1,10 +1,11 @@
 {
     "info": {
-        "buildVersion": "2662",
-        "cmdVersion": "2.6.6.2",
+        "buildVersion": "3000",
+        "cmdVersion": "3.0.0.0",
         "securityUpdate": "no"
     },
     "whatsNew": [
+        "Welcome to TeanCMD v3! Design regandit, optimizat si imbunatatit. Livrat cu multa dragoste din partea lui Twenty (www.tean.dev).",
         "Rezolvat bug auto login.",
         "Adaugata detectare automata cand clientul ajunge la mal la testul boat.",
         "Chat ID optimizat pentru o performanta sporita.",
