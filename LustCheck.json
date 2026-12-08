@@ -1,7 +1,7 @@
 {
     "info": {
-        "buildVersion": "2660",
-        "cmdVersion": "2.6.6.0",
+        "buildVersion": "2662",
+        "cmdVersion": "2.6.6.2",
         "securityUpdate": "no"
     },
     "whatsNew": [
@@ -9,7 +9,8 @@
         "Adaugata detectare automata cand clientul ajunge la mal la testul boat.",
         "Chat ID optimizat pentru o performanta sporita.",
         "Adaugata optiunea de a vedea cand prietenii se logheaza pe server.",
-        "Rezolvate bug-uri la licenta fly automata de pe cladiri si la licentele automate cu lvl 90+."
+        "Rezolvate bug-uri la licenta fly automata de pe cladiri si la licentele automate cu lvl 90+.",
+        "Adaugate poligoane pentru testul gun. Daca nu te afli la un poligon, nu poti incepe testul si se seteaza un checkpoint automat catre cel mai apropiat."
     ],
     "updateLogsNew": {
         "v2.5": [
