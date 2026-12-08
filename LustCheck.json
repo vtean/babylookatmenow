@@ -1,7 +1,7 @@
 {
     "info": {
         "buildVersion": "3000",
-        "cmdVersion": "3.0.0.0",
+        "cmdVersion": "3.0",
         "securityUpdate": "no"
     },
     "whatsNew": [
