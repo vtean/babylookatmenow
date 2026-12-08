@@ -1,6 +1,6 @@
 {
     "info": {
-        "buildVersion": "3100",
+        "buildVersion": "3101",
         "cmdVersion": "3.1",
         "securityUpdate": "no"
     },
@@ -13,7 +13,7 @@
         "Adaugata optiunea de a vedea cand prietenii se logheaza pe server.",
         "Rezolvate bug-uri la licenta fly automata de pe cladiri si la licentele automate cu lvl 90+.",
         "Adaugate poligoane pentru testul gun. Daca nu te afli la un poligon, nu poti incepe testul si se seteaza un checkpoint automat catre cel mai apropiat.",
-        "Multumiri speciale pentru Alex, care a participat activ in testarea actualizarilor. <3"
+        "Multumiri speciale lui Alex, care a participat activ si profesionist in testarea actualizarilor. <3"
     ],
     "updateLogsNew": {
         "2.5": [
