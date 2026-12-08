@@ -1,17 +1,19 @@
 {
     "info": {
-        "buildVersion": "3000",
-        "cmdVersion": "3.0",
+        "buildVersion": "3100",
+        "cmdVersion": "3.1",
         "securityUpdate": "no"
     },
     "whatsNew": [
         "Welcome to TeanCMD v3! Design regandit, optimizat si imbunatatit. Livrat cu multa dragoste din partea lui Twenty (www.tean.dev).",
+        "Regandite testele fly si boat automate. Acum cand se detecteaza aterizarea pe cladire / ajungerea la mal, va aparea un ecran de confirmare de catre instructor pentru siguranta.",
         "Rezolvat bug auto login.",
         "Adaugata detectare automata cand clientul ajunge la mal la testul boat.",
         "Chat ID optimizat pentru o performanta sporita.",
         "Adaugata optiunea de a vedea cand prietenii se logheaza pe server.",
         "Rezolvate bug-uri la licenta fly automata de pe cladiri si la licentele automate cu lvl 90+.",
-        "Adaugate poligoane pentru testul gun. Daca nu te afli la un poligon, nu poti incepe testul si se seteaza un checkpoint automat catre cel mai apropiat."
+        "Adaugate poligoane pentru testul gun. Daca nu te afli la un poligon, nu poti incepe testul si se seteaza un checkpoint automat catre cel mai apropiat.",
+        "Multumiri speciale pentru Alex, care a participat activ in testarea actualizarilor. <3"
     ],
     "updateLogsNew": {
         "2.5": [
