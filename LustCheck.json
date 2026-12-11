@@ -10,6 +10,12 @@
         "Imbunatatite sincronizarile prietenilor, a factiunii si a raportului de activitate."
     ],
     "updateLogsNew": {
+        "v3.1": [
+            "Rezolvate bug-uri la licenta fly automata de pe cladiri si la licentele automate cu lvl 90+.",
+            "Adaugate poligoane pentru testul gun. Daca nu te afli la un poligon, nu poti incepe testul si se seteaza un checkpoint automat catre cel mai apropiat.",
+            "Adaugat /pagesize customizabil la inceputul si finalul testelor pentru licente.",
+            "Adaugate pe panoul de bord informatii despre factiunea actuala si raport."
+        ],
         "v3.0": [
             "Welcome to TeanCMD v3! Design regandit, optimizat si imbunatatit. Livrat cu multa dragoste din partea lui Twenty (www.tean.dev).",
             "Bug fixes and improvements.",
@@ -18,10 +24,6 @@
             "Adaugata detectare automata cand clientul ajunge la mal la testul boat.",
             "Chat ID optimizat pentru o performanta sporita.",
             "Adaugata optiunea de a vedea cand prietenii se logheaza pe server.",
-            "Rezolvate bug-uri la licenta fly automata de pe cladiri si la licentele automate cu lvl 90+.",
-            "Adaugate poligoane pentru testul gun. Daca nu te afli la un poligon, nu poti incepe testul si se seteaza un checkpoint automat catre cel mai apropiat.",
-            "Adaugat /pagesize customizabil la inceputul si finalul testelor pentru licente.",
-            "Adaugate pe panoul de bord informatii despre factiunea actuala si raport.",
             "Multumiri speciale lui Alex, care a participat activ si profesionist in testarea actualizarilor. <3"
         ],
         "2.5": [
