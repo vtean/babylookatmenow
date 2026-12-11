@@ -7,6 +7,7 @@
     "whatsNew": [
         "Optimizari de cod si performanta.",
         "Exclus modul vechi de notificari GUI din cauza problemelor si bug-urilor acestuia. Implementat un sistem personalizat de notificari GUI.",
+        "Imbunatatite temele, culorile si contrastele dintre acestea.",
         "Imbunatatite sincronizarile prietenilor, a factiunii si a raportului de activitate."
     ],
     "updateLogsNew": {
