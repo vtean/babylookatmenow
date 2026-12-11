@@ -1,24 +1,29 @@
 {
     "info": {
-        "buildVersion": "3130",
-        "cmdVersion": "3.1.3",
+        "buildVersion": "3200",
+        "cmdVersion": "3.2.0",
         "securityUpdate": "no"
     },
     "whatsNew": [
-        "Welcome to TeanCMD v3! Design regandit, optimizat si imbunatatit. Livrat cu multa dragoste din partea lui Twenty (www.tean.dev).",
-        "Bug fixes and improvements.",
-        "Regandite testele fly si boat automate. Acum cand se detecteaza aterizarea pe cladire / ajungerea la mal, va aparea un ecran de confirmare de catre instructor pentru siguranta.",
-        "Rezolvat bug auto login.",
-        "Adaugata detectare automata cand clientul ajunge la mal la testul boat.",
-        "Chat ID optimizat pentru o performanta sporita.",
-        "Adaugata optiunea de a vedea cand prietenii se logheaza pe server.",
-        "Rezolvate bug-uri la licenta fly automata de pe cladiri si la licentele automate cu lvl 90+.",
-        "Adaugate poligoane pentru testul gun. Daca nu te afli la un poligon, nu poti incepe testul si se seteaza un checkpoint automat catre cel mai apropiat.",
-        "Adaugat /pagesize customizabil la inceputul si finalul testelor pentru licente.",
-        "Adaugate pe panoul de bord informatii despre factiunea actuala si raport.",
-        "Multumiri speciale lui Alex, care a participat activ si profesionist in testarea actualizarilor. <3"
+        "Optimizari de cod si performanta.",
+        "Exclus modul vechi de notificari GUI din cauza problemelor si bug-urilor acestuia. Implementat un sistem personalizat de notificari GUI.",
+        "Imbunatatite sincronizarile prietenilor, a factiunii si a raportului de activitate."
     ],
     "updateLogsNew": {
+        "v3.0": [
+            "Welcome to TeanCMD v3! Design regandit, optimizat si imbunatatit. Livrat cu multa dragoste din partea lui Twenty (www.tean.dev).",
+            "Bug fixes and improvements.",
+            "Regandite testele fly si boat automate. Acum cand se detecteaza aterizarea pe cladire / ajungerea la mal, va aparea un ecran de confirmare de catre instructor pentru siguranta.",
+            "Rezolvat bug auto login.",
+            "Adaugata detectare automata cand clientul ajunge la mal la testul boat.",
+            "Chat ID optimizat pentru o performanta sporita.",
+            "Adaugata optiunea de a vedea cand prietenii se logheaza pe server.",
+            "Rezolvate bug-uri la licenta fly automata de pe cladiri si la licentele automate cu lvl 90+.",
+            "Adaugate poligoane pentru testul gun. Daca nu te afli la un poligon, nu poti incepe testul si se seteaza un checkpoint automat catre cel mai apropiat.",
+            "Adaugat /pagesize customizabil la inceputul si finalul testelor pentru licente.",
+            "Adaugate pe panoul de bord informatii despre factiunea actuala si raport.",
+            "Multumiri speciale lui Alex, care a participat activ si profesionist in testarea actualizarilor. <3"
+        ],
         "2.5": [
             "Code improvements & fixes.",
             "Adaugata optiune pentru auto capitalize la mesajele trimise.",
