@@ -1,7 +1,7 @@
 {
     "info": {
-        "buildVersion": "3210",
-        "cmdVersion": "3.2.1",
+        "buildVersion": "3220",
+        "cmdVersion": "3.2.2",
         "securityUpdate": "no"
     },
     "whatsNew": [
